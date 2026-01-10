@@ -1,0 +1,9 @@
+services:
+  app:
+    image: ruby:latest
+    working_dir: /app
+    environment:
+      COLORTERM: truecolor
+    volumes:
+      - .:/app
+      - ./.local/root:/root
